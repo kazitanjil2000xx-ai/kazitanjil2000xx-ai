@@ -50,5 +50,5 @@ End-to-end video production, editing, animation, and post-production support for
 ---
 
 ## Portfolio & Contact
-* **Hire Me:** `[[Kazi Tanjil](https://onemarketers.com/freelancers/99)]`
-* **Email:** `[[Tanjil Rimon](kazitanjil2000xx@gmail.com)]`
+* **Hire Me:** `[[Kazi Tanjil]](https://onemarketers.com/freelancers/99)]`
+* **Email:** `[[Tanjil Rimon]](kazitanjil2000xx@gmail.com)]`
